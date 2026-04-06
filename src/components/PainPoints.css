@@ -1,0 +1,65 @@
+.pain-points {
+  background-color: var(--color-base);
+}
+
+.section-title {
+  font-size: 2.25rem;
+  color: var(--color-primary);
+  margin-bottom: 60px;
+}
+
+.section-title span {
+  color: var(--color-secondary);
+  border-bottom: 4px solid var(--color-accent);
+}
+
+.points-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 30px;
+}
+
+.point-card {
+  background: white;
+  padding: 40px 30px;
+  border-radius: 12px;
+  border: 1px solid #edf2f7;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+}
+
+.point-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+.point-icon {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fffaf0;
+  color: var(--color-secondary);
+  border-radius: 50%;
+}
+
+.point-title {
+  font-size: 1.25rem;
+  color: var(--color-primary);
+  margin-bottom: 16px;
+  font-weight: 700;
+}
+
+.point-description {
+  font-size: 1rem;
+  color: var(--color-text-muted);
+  line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 1.75rem;
+  }
+}
